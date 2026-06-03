@@ -608,7 +608,7 @@
       <div class="step">
         <div class="step-number">02</div>
         <div class="step-text">Like, repost and comment on our whitelist tweet</div>
-        <a href="TWEET_LINK_HERE" target="_blank" class="step-link" id="tweet-link">
+        <a href="https://x.com/MonsterDoods/status/2062129364565885390?s=20" target="_blank" class="step-link" id="tweet-link">
           
           Go To Tweet
         </a>
@@ -678,54 +678,29 @@
   </footer>
 
   <script>
-    async function submitWhitelist() {
-  const wallet = document.getElementById('wallet-input').value.trim();
-  const handle = document.getElementById('x-handle-input').value.trim();
-  const btn = document.querySelector('.btn-submit');
+    function submitWhitelist() {
+      const wallet = document.getElementById('wallet-input').value.trim();
+      const handle = document.getElementById('x-handle-input').value.trim();
 
-  if (!wallet || !handle) {
-    alert('Please fill in both your wallet address and X handle!');
-    return;
-  }
+      if (!wallet || !handle) {
+        alert('Please fill in both your wallet address and X handle!');
+        return;
+      }
 
-  if (!wallet.startsWith('0x') || wallet.length !== 42) {
-    alert('Please enter a valid Ethereum wallet address!');
-    return;
-  }
+      if (!wallet.startsWith('0x') || wallet.length !== 42) {
+        alert('Please enter a valid Ethereum wallet address!');
+        return;
+      }
 
-  if (!handle.startsWith('@')) {
-    alert('Please include @ in your X handle!');
-    return;
-  }
+      if (!handle.startsWith('@')) {
+        alert('Please include @ in your X handle!');
+        return;
+      }
 
-  btn.textContent = 'SUBMITTING...';
-  btn.disabled = true;
-
-  try {
-    await fetch('https://script.google.com/macros/s/AKfycbwTENIJ14BWanrFPHw3FGr8bfqfzXaB8rDTNE0ZCYPaLXMqm_QVmBk7QUjRwoTS-T13Cg/exec', {
-      method: 'POST',
-      mode: 'no-cors',
-      headers: {
-        'Content-Type': 'application/json'
-      },
-      body: JSON.stringify({
-        wallet_address: wallet,
-        x_handle: handle
-      })
-    });
-
-    document.getElementById('form-success').style.display = 'block';
-    document.getElementById('wallet-input').value = '';
-    document.getElementById('x-handle-input').value = '';
-    btn.textContent = 'APPLY NOW';
-    btn.disabled = false;
-
-  } catch (error) {
-    alert('Something went wrong. Please try again!');
-    btn.textContent = 'APPLY NOW';
-    btn.disabled = false;
-  }
-}
+      document.getElementById('form-success').style.display = 'block';
+      document.getElementById('wallet-input').value = '';
+      document.getElementById('x-handle-input').value = '';
+    }
   </script>
 
 </body>
