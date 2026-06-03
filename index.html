@@ -33,7 +33,6 @@
       overflow-x: hidden;
     }
 
-    /* NAVIGATION */
     nav {
       display: flex;
       justify-content: space-between;
@@ -93,7 +92,6 @@
       transform: scale(1.05);
     }
 
-    /* HERO */
     .hero {
       min-height: 100vh;
       display: flex;
@@ -146,9 +144,7 @@
       margin-bottom: 50px;
     }
 
-    .stat {
-      text-align: center;
-    }
+    .stat { text-align: center; }
 
     .stat-number {
       font-family: 'Bangers', cursive;
@@ -212,7 +208,6 @@
       transform: translate(-2px, -2px);
     }
 
-    /* GALLERY */
     .gallery {
       padding: 100px 40px;
       text-align: center;
@@ -255,7 +250,6 @@
       display: block;
     }
 
-    /* WHITELIST */
     .whitelist {
       padding: 100px 40px;
       text-align: center;
@@ -291,9 +285,7 @@
       transition: border-color 0.3s;
     }
 
-    .step:hover {
-      border-color: var(--yellow);
-    }
+    .step:hover { border-color: var(--yellow); }
 
     .step-number {
       font-family: 'Bangers', cursive;
@@ -323,9 +315,7 @@
       transition: transform 0.2s;
     }
 
-    .step-link:hover {
-      transform: scale(1.05);
-    }
+    .step-link:hover { transform: scale(1.05); }
 
     .whitelist-form {
       background: #111;
@@ -364,13 +354,8 @@
       outline: none;
     }
 
-    .form-group input:focus {
-      border-color: var(--yellow);
-    }
-
-    .form-group input::placeholder {
-      color: #444;
-    }
+    .form-group input:focus { border-color: var(--yellow); }
+    .form-group input::placeholder { color: #444; }
 
     .btn-submit {
       width: 100%;
@@ -406,7 +391,6 @@
       margin-top: 20px;
     }
 
-    /* MINT INFO */
     .mint-info {
       padding: 100px 40px;
       text-align: center;
@@ -462,7 +446,6 @@
       color: #aaaaaa;
     }
 
-    /* FOOTER */
     footer {
       padding: 60px 40px;
       text-align: center;
@@ -492,33 +475,20 @@
       transition: color 0.3s;
     }
 
-    .footer-links a:hover {
-      color: var(--yellow);
-    }
+    .footer-links a:hover { color: var(--yellow); }
 
     .footer-copy {
       font-size: 14px;
       color: #444;
     }
 
-    /* SCROLLBAR */
-    ::-webkit-scrollbar {
-      width: 6px;
-    }
-
-    ::-webkit-scrollbar-track {
-      background: var(--black);
-    }
-
-    ::-webkit-scrollbar-thumb {
-      background: var(--yellow);
-      border-radius: 3px;
-    }
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: var(--black); }
+    ::-webkit-scrollbar-thumb { background: var(--yellow); border-radius: 3px; }
   </style>
 </head>
 <body>
 
-  <!-- NAVIGATION -->
   <nav>
     <div class="nav-logo">MONSTER DOODS</div>
     <ul class="nav-links">
@@ -526,13 +496,9 @@
       <li><a href="#whitelist">Whitelist</a></li>
       <li><a href="#mint">Mint Info</a></li>
     </ul>
-    <a href="https://x.com/MonsterDoods" target="_blank" class="nav-x">
-      
-      Follow on X
-    </a>
+    <a href="https://x.com/MonsterDoods" target="_blank" class="nav-x">𝕏 Follow on X</a>
   </nav>
 
-  <!-- HERO -->
   <section class="hero">
     <div class="hero-bg"></div>
     <div class="hero-content">
@@ -558,60 +524,36 @@
       </div>
       <div class="hero-buttons">
         <a href="#whitelist" class="btn-primary">GET WHITELISTED</a>
-        <a href="https://x.com/MonsterDoods" target="_blank" class="btn-secondary">
-        
-          FOLLOW ON X
-        </a>
+        <a href="https://x.com/MonsterDoods" target="_blank" class="btn-secondary">𝕏 FOLLOW ON X</a>
       </div>
     </div>
   </section>
 
-  <!-- GALLERY -->
   <section class="gallery" id="gallery">
     <h2 class="section-title">MEET THE DOODS</h2>
     <div class="gallery-grid">
-      <div class="gallery-item">
-        <img src="images/1.jpg" alt="Monster Dood #1" />
-      </div>
-      <div class="gallery-item">
-        <img src="images/151.jpg" alt="Monster Dood #6" />
-      </div>
-      <div class="gallery-item">
-        <img src="images/11.jpg" alt="Monster Dood #11" />
-      </div>
-      <div class="gallery-item">
-        <img src="images/133.jpg" alt="Monster Dood #16" />
-      </div>
-      <div class="gallery-item">
-        <img src="images/6.jpg" alt="Monster Dood #47" />
-      </div>
-      <div class="gallery-item">
-        <img src="images/71.jpg" alt="Monster Dood #51" />
-      </div>
+      <div class="gallery-item"><img src="images/1.jpg" alt="Monster Dood #1" /></div>
+      <div class="gallery-item"><img src="images/151.jpg" alt="Monster Dood #151" /></div>
+      <div class="gallery-item"><img src="images/11.jpg" alt="Monster Dood #11" /></div>
+      <div class="gallery-item"><img src="images/133.jpg" alt="Monster Dood #133" /></div>
+      <div class="gallery-item"><img src="images/6.jpg" alt="Monster Dood #6" /></div>
+      <div class="gallery-item"><img src="images/71.jpg" alt="Monster Dood #71" /></div>
     </div>
   </section>
 
-  <!-- WHITELIST -->
   <section class="whitelist" id="whitelist">
     <h2 class="section-title">GET WHITELISTED</h2>
     <p class="whitelist-subtitle">Complete all steps below to apply for the Monster Doods whitelist. Whitelist spots are limited.</p>
-
     <div class="steps">
       <div class="step">
         <div class="step-number">01</div>
         <div class="step-text">Follow us on X to stay updated</div>
-        <a href="https://x.com/MonsterDoods" target="_blank" class="step-link">
-          
-          Follow @MonsterDoods
-        </a>
+        <a href="https://x.com/MonsterDoods" target="_blank" class="step-link">𝕏 Follow @MonsterDoods</a>
       </div>
       <div class="step">
         <div class="step-number">02</div>
         <div class="step-text">Like, repost and comment on our whitelist tweet</div>
-        <a href="https://x.com/MonsterDoods/status/2062134721249943688?s=20" target="_blank" class="step-link" id="tweet-link">
-          
-          Go To Tweet
-        </a>
+        <a href="https://x.com/MonsterDoods/status/2062134721249943688?s=20" target="_blank" class="step-link">𝕏 Go To Tweet</a>
       </div>
       <div class="step">
         <div class="step-number">03</div>
@@ -635,7 +577,6 @@
     </div>
   </section>
 
-  <!-- MINT INFO -->
   <section class="mint-info" id="mint">
     <h2 class="section-title">MINT INFO</h2>
     <div class="mint-cards">
@@ -666,11 +607,10 @@
     </div>
   </section>
 
-  <!-- FOOTER -->
   <footer>
     <div class="footer-logo">MONSTER DOODS</div>
     <div class="footer-links">
-      <a href="https://x.com/MonsterDoods" target="_blank">X (Twitter)</a>
+      <a href="https://x.com/MonsterDoods" target="_blank">𝕏 (Twitter)</a>
       <a href="https://opensea.io" target="_blank">OpenSea</a>
       <a href="https://sepolia.etherscan.io/address/0xc5e3171b03285DA141DBd56BD73097aba21C6cE5" target="_blank">Contract</a>
     </div>
@@ -678,9 +618,10 @@
   </footer>
 
   <script>
-    function submitWhitelist() {
+    async function submitWhitelist() {
       const wallet = document.getElementById('wallet-input').value.trim();
       const handle = document.getElementById('x-handle-input').value.trim();
+      const btn = document.querySelector('.btn-submit');
 
       if (!wallet || !handle) {
         alert('Please fill in both your wallet address and X handle!');
@@ -697,9 +638,31 @@
         return;
       }
 
-      document.getElementById('form-success').style.display = 'block';
-      document.getElementById('wallet-input').value = '';
-      document.getElementById('x-handle-input').value = '';
+      btn.textContent = 'SUBMITTING...';
+      btn.disabled = true;
+
+      try {
+        await fetch('https://script.google.com/macros/s/AKfycbxrzo87o7qJmiGay4VwAvl0fHzyd9tt0YNu8ola-MhaFiTtyu6p16S2R44bNA_zn4tuWw/exec', {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            wallet_address: wallet,
+            x_handle: handle
+          })
+        });
+
+        document.getElementById('form-success').style.display = 'block';
+        document.getElementById('wallet-input').value = '';
+        document.getElementById('x-handle-input').value = '';
+        btn.textContent = 'APPLY NOW';
+        btn.disabled = false;
+
+      } catch (error) {
+        alert('Something went wrong. Please try again!');
+        btn.textContent = 'APPLY NOW';
+        btn.disabled = false;
+      }
     }
   </script>
 
